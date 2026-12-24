@@ -1,5 +1,5 @@
 from django.contrib import messages
-from django.contrib.auth import login
+from django.contrib.auth import login, logout
 from django.contrib.auth.decorators import login_required
 from django.contrib.auth.forms import UserCreationForm
 from django.db.models import Q, Sum, Count
@@ -16,6 +16,10 @@ def register(request):
     form = UserCreationForm(request.POST or None)
     if form.is_valid(): login(request, form.save()); return redirect('dashboard')
     return render(request, 'registration/register.html', {'form': form})
+
+def logout_view(request):
+    logout(request)
+    return redirect('login')
 
 @login_required
 def patient_list(request):
