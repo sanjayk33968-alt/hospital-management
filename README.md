@@ -115,6 +115,11 @@ Task submission link: https://www.freeinternships.in/blog/
 
 The screenshots document the login, sign-up, dashboard, patients, appointments, patient profile, and billing workflows.
 
+## YouTube Demo
+
+**Hospital Management System Demo Video**  
+https://www.youtube.com/watch?v=e1aA2eaR5ug
+
 ## Production checklist
 
 Set DEBUG=False, use a strong SECRET_KEY, configure ALLOWED_HOSTS, enable HTTPS, use a managed MySQL database, add role-based permissions, configure backups, and complete a privacy/security review before real patient data is used.
