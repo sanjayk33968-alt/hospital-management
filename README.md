@@ -102,6 +102,19 @@ Task domain: Healthcare / Hospital Management
 Database: MySQL 8+
 Task submission link: https://www.freeinternships.in/blog/
 
+## Project report and screenshots
+
+- [Hospital Management System Project Report](Hospital_Management_System_Project_Report.docx)
+- [Screenshot 1 — Login](screenshots/Screenshot%202026-12-24%20230327.png)
+- [Screenshot 2 — Sign up](screenshots/Screenshot%202026-12-24%20230337.png)
+- [Screenshot 3 — Dashboard](screenshots/Screenshot%202026-12-24%20230352.png)
+- [Screenshot 4 — Patients](screenshots/Screenshot%202026-12-24%20230401.png)
+- [Screenshot 5 — Appointments](screenshots/Screenshot%202026-12-24%20230418.png)
+- [Screenshot 6 — Patient detail](screenshots/Screenshot%202026-12-24%20230434.png)
+- [Screenshot 7 — Billing](screenshots/Screenshot%202026-12-24%20230628.png)
+
+The screenshots document the login, sign-up, dashboard, patients, appointments, patient profile, and billing workflows.
+
 ## Production checklist
 
 Set DEBUG=False, use a strong SECRET_KEY, configure ALLOWED_HOSTS, enable HTTPS, use a managed MySQL database, add role-based permissions, configure backups, and complete a privacy/security review before real patient data is used.
