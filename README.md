@@ -69,6 +69,16 @@ Migrations create Django authentication tables and all remaining application tab
 
     py manage.py runserver
 
+### Demo data
+
+To load presentation data for screenshots and testing:
+
+    py manage.py seed_demo
+
+Demo login password: `DemoPass123!`
+
+Demo users include `hospital_admin`, `dr_anna`, `dr_rahul`, `dr_priya`, and `reception_demo`.
+
 Open:
 - Login: http://127.0.0.1:8000/login/
 - Sign up: http://127.0.0.1:8000/register/
